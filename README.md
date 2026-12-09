@@ -13,5 +13,6 @@
 - Business dashboard: sales stats, order status updates, product and stock management, discounts, customers, settings
 
 
--ON PROGRESS-
+ON PROGRESS
+
 ==MY FRIEND'S BUSINESS==
